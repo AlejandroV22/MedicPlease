@@ -106,13 +106,25 @@ MonoBehaviour:
   - examName: Dolor y temperatura
     isRelevant: 1
   correctExtraExams:
-  - "AngioTC de cuello y cr\xE1neo"
-  - Electroencefalograma
-  - "Resonancia magn\xE9tica de columna vertebral"
+  - "AngioTC de cuello y cr\xE1neo:  tomograf\xEDa computarizada con contraste intravenoso
+    que visualiza las arterias y venas del cuello y del cr\xE1neo para detectar obstrucciones,
+    aneurismas o malformaciones vasculares."
+  - "Electroencefalograma: registro de la actividad el\xE9ctrica cerebral mediante
+    electrodos en el cuero cabelludo, usado para detectar alteraciones como epilepsia
+    o encefalopat\xEDas."
+  - "Resonancia magn\xE9tica de columna vertebral: estudio de imagen por campos magn\xE9ticos
+    que muestra con alta resoluci\xF3n los discos, v\xE9rtebras, m\xE9dula y nervios
+    de la columna, sin radiaci\xF3n ionizante."
   extraExamsNecessaryForDiagnosis: 010000
   wrongExtraExams:
-  - "Cuadro Hem\xE1tico"
-  - "Tomograf\xEDa de cr\xE1neo simple"
-  - "Gammagraf\xEDa de perfusi\xF3n pulmonar"
+  - "Cuadro Hem\xE1tico: an\xE1lisis de sangre que cuantifica gl\xF3bulos rojos,
+    gl\xF3bulos blancos, plaquetas y hemoglobina, para evaluar anemia, infecciones
+    o trastornos de la coagulaci\xF3n."
+  - "Tomograf\xEDa de cr\xE1neo simple: tomograf\xEDa por rayos X en cortes del cr\xE1neo
+    y el enc\xE9falo sin contraste intravenoso, usada para descartar hemorragias,
+    fracturas o lesiones estructurales agudas."
+  - "Gammagraf\xEDa de perfusi\xF3n pulmonar: estudio de medicina nuclear que inyecta
+    un radiof\xE1rmaco para visualizar el flujo sangu\xEDneo de los pulmones, \xFAtil
+    sobre todo para detectar tromboembolismo pulmonar."
   feedback: Hola soy la realimentacion
   scriptPath: {fileID: 4900000, guid: aa8a7faa94af4284bb830f78089372f3, type: 3}

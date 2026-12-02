@@ -77,13 +77,26 @@ MonoBehaviour:
   - examName: Dolor y temperatura
     isRelevant: 0
   correctExtraExams:
-  - "Medici\xF3n de signos vitales"
-  - Fondo de ojo
-  - "Tomograf\xEDa cerebral"
+  - "Medici\xF3n de signos vitales: registro de los par\xE1metros b\xE1sicos del
+    cuerpo (frecuencia card\xEDaca, frecuencia respiratoria, presi\xF3n arterial,
+    temperatura y saturaci\xF3n de ox\xEDgeno) para evaluar el estado general del
+    paciente."
+  - "Fondo de ojo: examen visual de la retina, el disco \xF3ptico y los vasos sangu\xEDneos
+    en la parte posterior del ojo, \xFAtil para detectar retinopat\xEDa, glaucoma
+    o hipertensi\xF3n."
+  - "Tomograf\xEDa cerebral: estudio de im\xE1genes por rayos X en cortes que muestra
+    la estructura del cerebro y el cr\xE1neo, usado para detectar hemorragias, fracturas,
+    tumores o infartos."
   extraExamsNecessaryForDiagnosis: 010100
   wrongExtraExams:
-  - "Resonancia magn\xE9tica cerebral"
-  - Electroencefalograma
-  - "Cuadro hem\xE1tico"
+  - "Resonancia magn\xE9tica cerebral: estudio por campos magn\xE9ticos que ofrece
+    im\xE1genes detalladas del tejido cerebral, \xFAtil para lesiones, tumores, esclerosis
+    m\xFAltiple o epilepsia, sin radiaci\xF3n ionizante."
+  - "Electroencefalograma: registro de la actividad el\xE9ctrica cerebral mediante
+    electrodos en el cuero cabelludo, usado para detectar alteraciones como epilepsia
+    o encefalopat\xEDas."
+  - "Cuadro hem\xE1tico: an\xE1lisis de sangre que cuantifica gl\xF3bulos rojos,
+    gl\xF3bulos blancos, plaquetas y hemoglobina, para evaluar anemia, infecciones
+    o trastornos de la coagulaci\xF3n."
   feedback: Hola soy la realimentacion
   scriptPath: {fileID: 4900000, guid: db72964a9f5e81142b3e584467605b50, type: 3}
